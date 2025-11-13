@@ -1,0 +1,14 @@
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/bin/Debug/net9.0/Task 2
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/bin/Debug/net9.0/Task 2.deps.json
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/bin/Debug/net9.0/Task 2.runtimeconfig.json
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/bin/Debug/net9.0/Task 2.dll
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/bin/Debug/net9.0/Task 2.pdb
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/Task 2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/Task 2.AssemblyInfoInputs.cache
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/Task 2.AssemblyInfo.cs
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/Task 2.csproj.CoreCompileInputs.cache
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/Task 2.dll
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/refint/Task 2.dll
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/Task 2.pdb
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/Task 2.genruntimeconfig.cache
+/Users/sauravbasnet/Downloads/dotnet Y3/Week 3 tasks/Task 2/obj/Debug/net9.0/ref/Task 2.dll
